@@ -12,6 +12,14 @@ The link will appear in red. Click the link and a new page with that title is cr
 
 * Creating Issues
 
+  * [[Basic Issues|Basic-Issues]]
+
+  * [[User Stories|User-Stories]]
+
+* Waffle.io
+
+  * [[Basic Usage|Basic-Usage]]
+
 * Adding Files
 
   * [[Drag And Drop|Drag-And-Drop]]
