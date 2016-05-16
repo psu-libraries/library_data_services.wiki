@@ -41,7 +41,7 @@ We'll be entering our user stories as issues on Github, then using a Waffle.io b
 You should also add appropriate labels and a milestone. Don't worry about getting it right. These things can always be changed and often are as the group works on a story.
 
 
-## Working with User Stories
+## Working with User Stories in Waffle.io
 
 The Waffle board is divided into several columns. Waffle has four by default and I added two. The four default columns are **Backlog**, **Ready**, **In Progress** and **Done**. I added **Icebox** and **Needs Review** as they are often used. 
 
