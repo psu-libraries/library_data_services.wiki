@@ -18,10 +18,6 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 
   * [[User Stories|User-Stories]]
 
-* Waffle.io
-
-  * [[Basic Usage|Basic-Usage]]
-
 * Adding Files
 
   * [[Drag And Drop|Drag-And-Drop]]
