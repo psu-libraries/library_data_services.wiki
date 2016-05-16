@@ -10,6 +10,14 @@ The link will appear in red. Click the link and a new page with that title is cr
 
 # Table of Contents
 
+* Creating Issues
+
+* Adding Files
+
+  * [[Drag And Drop|Drag-And-Drop]]
+
+  * [[Command Line|Command-Line]]
+
 * Agendas And Meeting Notes
 
   * [[Thursday April 28, 2016|Thursday-April-28-2016]]
