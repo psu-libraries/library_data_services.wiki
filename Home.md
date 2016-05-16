@@ -1,0 +1,15 @@
+Welcome to the Library Data Services Model wiki!
+
+This is where all of our documentation, notes and other **_non deliverables_** go. This page is primarily a Table Of Contents (TOC). To add a page the easiest thing to do is to add a line in the TOC where it should go and format it like this.
+
+```markdown
+  [[My Page Title|My-Page-Title]]
+```
+
+The link will appear in red. Click the link and a new page with that title is created for you. Caps will be honored, and dashes are interpreted as space. If the title isn't formatted how you like, just delete the page and rework the link.
+
+# Table of Contents
+
+* Agendas And Meeting Notes
+
+  * [[Thursday April 28|Thursday-April-28]]
