@@ -8,6 +8,8 @@ This is where all of our documentation, notes and other **_non deliverables_** g
 
 The link will appear in red. Click the link and a new page with that title is created for you. Caps will be honored, and dashes are interpreted as space. If the title isn't formatted how you like, just delete the page and rework the link.
 
+Also, as suggested in the README, if you want to edit this feel free. If something doesn't make sense feel free to submit an issue and label it as **_question_**. If you want to discuss a change just submit an issue as **_discussion_**. Everything is versioned, and credit/blame is given to the author too, so we can always go back if we need to.
+
 # Table of Contents
 
 * Creating Issues
