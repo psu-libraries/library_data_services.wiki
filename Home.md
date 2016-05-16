@@ -12,4 +12,4 @@ The link will appear in red. Click the link and a new page with that title is cr
 
 * Agendas And Meeting Notes
 
-  * [[Thursday April 28|Thursday-April-28]]
+  * [[Thursday April 28, 2016|Thursday-April-28-2016]]
