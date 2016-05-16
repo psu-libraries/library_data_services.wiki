@@ -1,4 +1,4 @@
-We'll be entering our user stories as issues on Github, then using a Waffle.io board that integrates with Github to organize them further. By using labeling conventions, milestones and markdown, it is possible to create a very organized and actionable project plan that without too much work. 
+We'll be entering our user stories as issues on Github, then using a Waffle.io board that integrates with Github to organize them further. By using labeling conventions, milestones and markdown, it is possible to create a very organized and actionable project plan that without too much work. We can work from a common template and a set of milestones and labels.
 
 ## User Story Issue Template
 > I will have a copy of this in the repo too.
@@ -37,3 +37,8 @@ We'll be entering our user stories as issues on Github, then using a Waffle.io b
 
   - [ ] Passed User tests
 ```
+
+You should also add appropriate labels and a milestone. Don't worry about getting it right. These things can always be changed and often are as the group works on a story.
+
+Once you add an issue into Github. It will automatically populate the **Backlog** column on our [Waffle board](https://waffle.io/psu-libraries/library_data_services_model). 
+
