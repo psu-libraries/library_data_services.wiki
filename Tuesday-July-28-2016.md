@@ -2,6 +2,8 @@
 
 * Review personas 
 
+  * DataONE Personas
+
 * Review user stories 
 
 * Review charge
