@@ -6,6 +6,8 @@
 
 * Review user stories 
 
+* Review Charge
+
 * Discuss moving forward 
 
   * What we need to write more personas 
