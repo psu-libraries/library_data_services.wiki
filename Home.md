@@ -28,4 +28,4 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 
   * [[Thursday April 28, 2016|Thursday-April-28-2016]]
 
-  * [[Tuesday July 12, 2016|Tuesday-July-28-2106]]
+  * [[Tuesday July 12, 2016|Tuesday-July-28-2016]]
