@@ -1,3 +1,7 @@
+* Bid farewell to Patricia (if she makes it?)
+
+  * Discuss ramifications
+
 * Review personas 
 
 * Review user stories 
