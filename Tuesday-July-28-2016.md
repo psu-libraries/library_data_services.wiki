@@ -6,6 +6,8 @@
 
 * Review user stories 
 
+* Demo and discuss workflow
+
 * Review Charge
 
 * Discuss moving forward 
