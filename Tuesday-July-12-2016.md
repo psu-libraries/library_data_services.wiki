@@ -9,6 +9,8 @@
 
   > Just showed these as an example of personas used in this field. https://www.dataone.org/user-personas
 
+  > Several changes were made to categories of personas 
+
 * Review user stories 
 
   > Deferred a little for Rama to describe Scenarios in the next meeting.
