@@ -4,6 +4,8 @@
 
   * Decide on approach
 
+* Potential Papers
+
 * Review Personas
 
   * Gaps 
