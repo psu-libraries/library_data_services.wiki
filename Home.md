@@ -24,6 +24,8 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 
   * [[Command Line|Command-Line]]
 
+* [[Partners|Partners]]
+
 * Agendas And Meeting Notes
 
   * [[Thursday April 28, 2016|Thursday-April-28-2016]]
