@@ -5,3 +5,15 @@ The primary Persona should be mentioned in the first sentence, and linked. In ad
 Do not provide solutions to the problem as that is the responsibility of the [Solution issues](Solutions).
 
 Do not worry about linking the Solutions either. The linking happens automatically when you link a solution back to its relevant problem
+
+## Template
+
+```markdown
+
+[Random Citizen](https://github.com/psu-libraries/personas/wiki/Random-Citizen) is having a difficult time writing a problem. She has tried several times but she is having a hard time organizing her problem. Every time it seems like it just grows and grows until the problem becomes unsolvable.
+
+### Other Relevant Personas
+
+[Dr. Robert Underdunk Terwilliger JR.](https://github.com/psu-libraries/personas/wiki/Sideshow-Bob)
+[Calvin Fischoeder](https://github.com/psu-libraries/personas/wiki/Calvin-Fischoeder)
+
