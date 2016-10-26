@@ -16,7 +16,11 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 
   * [[Basic Issues|Basic-Issues]]
 
-  * [[User Stories|User-Stories]]
+  * [[Problems|Problems]]
+
+  * [[Solutions|Solutions]]
+
+  * [[Tagging and Other Information|Tagging-and-Other-Information]]
 
 * Adding Files
 
