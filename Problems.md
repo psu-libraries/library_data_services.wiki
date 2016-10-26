@@ -1,0 +1,5 @@
+Problems describe difficulties, pain points or other forms of inefficiency users might be having. For us they are opportunities for providing a service, or partnering with other entities to provide a service. The should typically be told from the point of view of a user and provide a brief but informative narrative of the problem the user is facing. It should describe what the user is trying to accomplish, the parts where the user is finding difficulties and often how it makes them feel. 
+
+The primary Persona should be mentioned in the first sentence, and linked. In addition, any other relevant personas should also be linked in a section below. 
+
+Do not provide solutions to the problem as that is the responsibility of the [solutions issues](Solutions).
