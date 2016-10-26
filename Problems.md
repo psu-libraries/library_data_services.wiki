@@ -2,4 +2,6 @@ Problems describe difficulties, pain points or other forms of inefficiency users
 
 The primary Persona should be mentioned in the first sentence, and linked. In addition, any other relevant personas should also be linked in a section below. 
 
-Do not provide solutions to the problem as that is the responsibility of the [solutions issues](Solutions).
+Do not provide solutions to the problem as that is the responsibility of the [Solution issues](Solutions).
+
+Do not worry about linking the Solutions either. The linking happens automatically when you link a solution back to its relevant problem
