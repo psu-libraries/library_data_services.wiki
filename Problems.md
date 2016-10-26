@@ -2,6 +2,8 @@ Problems describe difficulties, pain points or other forms of inefficiency users
 
 The primary Persona should be mentioned in the first sentence, and linked. In addition, any other relevant personas should also be linked in a section below. 
 
+Finally, make sure and add a **problem** tag to the issue. This will ensure that it can be searched for as a problem and it will also assign it to the **Problem** column in our [waffle board](https://waffle.io/psu-libraries/library_data_services_model).
+
 Do not provide solutions to the problem as that is the responsibility of the [Solution issues](Solutions).
 
 Do not worry about linking the Solutions either. The linking happens automatically when you link a solution back to its relevant problem
