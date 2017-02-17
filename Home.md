@@ -28,6 +28,8 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 
   * [[Command Line|Command-Line]]
 
+* [[Label Definitions|Label-Definitions]]
+
 * [[Partners|Partners]]
 
 * Agendas And Meeting Notes
