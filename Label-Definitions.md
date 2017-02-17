@@ -1,3 +1,5 @@
+The intended use of the Issue labels is described here. Not all issues are described. However, if you feel there needs to be a label description here, feel free to add it or ask that it be added.
+
 #### Research Data Planning
 Refers to activities that typically occur prior to the onset of research and often occur during the process of grant writing. Activities include but are not limited to: 
 * Writing Data Management Plans
