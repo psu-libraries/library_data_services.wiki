@@ -12,6 +12,8 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 
 # Table of Contents
 
+## [[Educational Plan|Educational-Plan]]
+
 * Creating Issues
 
   * [[Basic Issues|Basic-Issues]]
