@@ -19,7 +19,7 @@ For very large datasets with a lot of files or large files, the easiest thing to
 
 Verify that the files are uploaded successfully. For very large datasets you might just verify a subset of files unless you find failures. A failed upload will still get a record and in may ways appear successful. However, the file size will be zero, and it will not usually have the file characterization data associated with it. 
 
-> *NOTE: * Automating this would be a good thing.
+> NOTE:  Automating this would be a good thing.
 
 You can also do a quick scan of the quality of the data in regards to its organization and documentation. Note any unusual file formats, or formats that will require attention (i.e. Excel files that need conversion to CSV). Also note if there is a README uploaded with the content, if there are data dictionaries, and if any analysis code is included.
 
@@ -54,6 +54,8 @@ Additionally, you can sometimes take this opportunity to rename columns. Column 
 
 Column names should not contain space or special characters. They should also not start with a number. Snake case is also preferred over camel case. This maximizes the portability between different statistical and programming languages.
 
+> NOTE: Renaming the column names can prevent analysis scripts from running. Either edit the analysis scripts or don't change the names in this case.
+
 ```
 ## Good
 this_says_variable       # Snake case is readable and should work in every programming language
@@ -67,8 +69,23 @@ thisSaysVariable        # Slightly less readable
 1var
 t
 var(1)
-
 ```
+
+### Verify The Files
+Open up all the files (or in very large data sets subsample) and verify that they can be opened. Document in the README what software can be used to open the files. Include version numbers of the software.
+
+> NOTE: We can also put copies of some software into ScholarSphere if that makes sense to do. Just link to that software from the README.
+
+
+### Rerun Analyses
+
+Most times the user will not submit analyses with their data. The funding agencies and publishers are starting to require this more often so we will probably see it more and more. It is also something the researchers don't always like to do. If they don't submit analysis codes, it is good to ask for it (be prepared to be refused).
+
+If you have access to the analysis code try to rerun it. Document any dependencies or non-obvious steps to running the code. Ideally there should be one master script (often named main.xx) that will run the entire analysis. Ideally it should also load any dependencies. Neither of these things often happens. Sometimes, it is possible to rewrite the code enough to do that though. I also read through the code and add comments where appropriate. Sometimes some rewriting and reorganization can be done too.
+
+### Other Things
+
+As noted earlier, not all contingencies can be accounted for. Look for things that should be documented or changed to make the data more understandable, reproducible and reusable.
 
 ## 5. Request Information and Changes
 
