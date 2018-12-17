@@ -37,6 +37,39 @@ It is often useful to open up a GitHub ticket and start making a plan there, not
 
 ## 4. Curation
 
+This part is where most of the work lies, and also the  most variable. The most common tasks are listed, however, it should be noted that each dataset can have unique issues or needs. Part of the fun and challenge of data curation rests in those areas. You get the best response rate and the most cooperation when you can do a lot of the work for the user. This includes writing the README and data dictionaries as much as possible as well as doing any file conversions. While this might seem a lot of work, often when users submit datasets in the future, they have incorporated what they have learned in subsequent submissions. Also, it is quite likely that failure to respond to curation requests is a result of both lack of time on the part of the researcher, and also, more importantly, lack of knowledge and skill about good data practices. Providing a strong start for the researcher to work with overcomes both challenges.
+
+### README
+
+If a README has not been supplied, then write one for the researcher. A template can be found [here](https://github.com/olendorf/read_me_templates/blob/master/templates/README_generic.txt) along with a couple other templates. The goal of the README is to provide a good overview for the data that will give another user enough information to confidently reuse the data. While a README is often written last in a project, [best practices](http://tom.preston-werner.com/2010/08/23/readme-driven-development.html) suggest that it should be written first by the researcher and updated often. This provides a good way for their team to understand what is going on in the project. Using this logic will often strike home with researchers.
+
+Write as much of the README as you can. Clearly denote areas where the researcher should fill in missing information.
+
+
+### Data Dictionaries
+
+Most data will have some sort of tabular component. All tabular data (CSV, Excel etc) should have a data dictionary. At minimum it should consist of column headings with a description of what that column contains, units, and often notes about how it was collected. Other data that can often benefit from a data dictionary are hierarchical data (JSON, XML, HDF5) and also complex file structures.
+
+Additionally, you can sometimes take this opportunity to rename columns. Column names should be short and descriptive and use complete words. Well named columns help other understand the data more and alleviate the need for other users to constantly refer to the data dictionary.
+
+Column names should not contain space or special characters. They should also not start with a number. Snake case is also preferred over camel case. This maximizes the portability between different statistical and programming languages.
+
+```
+## Good
+this_says_variable       # Snake case is readable and should work in every programming language
+variable_1
+
+## Acceptable
+ThisSaysVariable        # will need to be downcased for many programming langauges
+thisSaysVariable        # Slightly less readable
+
+## Bad
+1var
+t
+var(1)
+
+```
+
 ## 5. Request Information and Changes
 
 ## 6. Verification Finalization
