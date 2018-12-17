@@ -21,7 +21,7 @@ Verify that the files are uploaded successfully. For very large datasets you mig
 
 > *NOTE: * Automating this would be a good thing.
 
-You can also do a quick scan of the quality of the data in regards to its organization and documentation. Note any unusual file formats, or formats that will require attention (i.e. Excel files that need conversion to CSV).
+You can also do a quick scan of the quality of the data in regards to its organization and documentation. Note any unusual file formats, or formats that will require attention (i.e. Excel files that need conversion to CSV). Also note if there is a README uploaded with the content, if there are data dictionaries, and if any analysis code is included.
 
 ## 3. Triage and Planning
 
@@ -33,7 +33,7 @@ Datasets can be categorized into three groups:
 
 Group 2 is by far the most common and also where you should spend most of your effort.
 
-
+It is often useful to open up a GitHub ticket and start making a plan there, noting what changes are recommended for the dataset. Also create README, data dictionary and any other additional files at this point.
 
 ## 4. Curation
 
