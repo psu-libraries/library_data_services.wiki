@@ -12,8 +12,6 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 
 # Table of Contents
 
-## [[Educational Plan|Educational-Plan]]
-
 * Creating Issues
 
   * [[Basic Issues|Basic-Issues]]
@@ -33,6 +31,8 @@ Also, as suggested in the README, if you want to edit this feel free. If somethi
 * [[Label Definitions|Label-Definitions]]
 
 * [[Partners|Partners]]
+
+* [[Data Curation Workflow|Data-Curation-Workflow]]
 
 * Agendas And Meeting Notes
 
